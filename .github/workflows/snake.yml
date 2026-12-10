@@ -1,7 +1,7 @@
-name: Generate Snake Animation
+name: Gerar animações do perfil
 
 on:
-  # Roda 1x por dia pra atualizar a cobrinha
+  # Roda 1x por dia para atualizar a cobrinha e o painel
   schedule:
     - cron: "0 0 * * *"
   # Permite rodar manualmente na aba Actions
@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
       - name: Gerar SVGs da snake
         uses: Platane/snk@v3
         id: snake-gif
@@ -27,6 +30,12 @@ jobs:
           outputs: |
             dist/github-snake.svg?color_snake=%23c8102e&color_dots=%23ebedf0,%23ffc2c2,%23ff7a7a,%23e5383b,%239e1a20
             dist/github-snake-dark.svg?palette=github-dark&color_snake=%23ff4d4d&color_dots=%23161b22,%234a0f12,%237a1419,%23b31b23,%23e5383b
+
+      - name: Gerar painel de contribuições
+        run: python3 .github/scripts/painel.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
 
       - name: Publicar na branch "output"
         uses: crazy-max/ghaction-github-pages@v3.1.0
