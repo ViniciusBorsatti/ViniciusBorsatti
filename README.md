@@ -5,7 +5,7 @@
 
 <!-- Carro -->
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/ViniciusBorsatti/ViniciusBorsatti/main/assets/carro.svg?v=2" alt="Carro andando"/>
+  <a href="https://github.com/ViniciusBorsatti"><img width="100%" src="https://raw.githubusercontent.com/ViniciusBorsatti/ViniciusBorsatti/main/assets/carro.svg?v=2" alt="Carro andando"/></a>
 </p>
 
 <!-- Painel -->
