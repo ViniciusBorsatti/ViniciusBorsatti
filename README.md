@@ -32,14 +32,10 @@
 
 <br/>
 
-<!-- Fora do código -->
-<h3 align="center">Fora do código</h3>
+<!-- Carro -->
 <p align="center">
-  <img height="60" src="https://raw.githubusercontent.com/ViniciusBorsatti/ViniciusBorsatti/main/assets/Jetta-removebg-preview.png" alt="Volkswagen Jetta"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="60" src="https://raw.githubusercontent.com/ViniciusBorsatti/ViniciusBorsatti/main/assets/inter-removebg-preview.png" alt="Sport Club Internacional"/>
+  <img width="100%" src="https://raw.githubusercontent.com/ViniciusBorsatti/ViniciusBorsatti/main/assets/carro.svg" alt="Carro andando"/>
 </p>
-<p align="center"><sub>🚗 Volkswagen &nbsp;·&nbsp; 🔴⚪ Colorado de coração</sub></p>
 
 <br/>
 
