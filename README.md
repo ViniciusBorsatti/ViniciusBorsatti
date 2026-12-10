@@ -1,16 +1,16 @@
 <!-- Banner -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4a0f12,50:9e1a20,100:e5383b&height=190&section=header&text=Vin%C3%ADcius%20Tebaldi%20Borsatti&fontSize=38&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20Developer%20%C2%B7%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20no%20IFC&descSize=16&descAlignY=58&animation=fadeIn" alt="Vinícius Tebaldi Borsatti"/>
+  <picture><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4a0f12,50:9e1a20,100:e5383b&height=190&section=header&text=Vin%C3%ADcius%20Tebaldi%20Borsatti&fontSize=38&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20Developer%20%C2%B7%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20no%20IFC&descSize=16&descAlignY=58&animation=fadeIn" alt="Vinícius Tebaldi Borsatti"/></picture>
 </p>
 
 <!-- Carro -->
 <p align="center">
-  <a href="https://github.com/ViniciusBorsatti"><img width="100%" src="https://raw.githubusercontent.com/ViniciusBorsatti/ViniciusBorsatti/main/assets/carro.svg?v=2" alt="Carro andando"/></a>
+  <picture><img width="100%" src="https://raw.githubusercontent.com/ViniciusBorsatti/ViniciusBorsatti/main/assets/carro.svg?v=2" alt="Carro andando"/></picture>
 </p>
 
 <!-- Painel -->
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/ViniciusBorsatti/ViniciusBorsatti/output/painel.svg" alt="Painel de contribuições"/>
+  <picture><img width="100%" src="https://raw.githubusercontent.com/ViniciusBorsatti/ViniciusBorsatti/output/painel.svg" alt="Painel de contribuições"/></picture>
 </p>
 
 <br/>
@@ -26,7 +26,7 @@
 <!-- Stack -->
 <h3 align="center">Stack</h3>
 <p align="center">
-  <a href="#"><img src="https://skillicons.dev/icons?i=python,flask,c,html,css,js,ts,nodejs,react,php,postgres,docker&theme=dark&perline=12" alt="Stack"/></a>
+  <picture><img src="https://skillicons.dev/icons?i=python,flask,c,html,css,js,ts,nodejs,react,php,postgres,docker&theme=dark&perline=12" alt="Stack"/></picture>
 </p>
 
 <br/>
@@ -34,10 +34,10 @@
 <!-- Stats -->
 <h3 align="center">GitHub</h3>
 <p align="center">
-  <img height="195" src="https://github-readme-stats-one-taupe-85.vercel.app/api?username=ViniciusBorsatti&show_icons=true&include_all_commits=true&count_private=true&custom_title=Estat%C3%ADsticas&bg_color=0d1117&title_color=e5383b&icon_color=e5383b&text_color=c9d1d9&ring_color=e5383b&border_color=30363d&border_radius=10" alt="GitHub Stats"/>
-  <img height="195" src="https://github-readme-stats-one-taupe-85.vercel.app/api/top-langs/?username=ViniciusBorsatti&layout=compact&langs_count=8&count_private=true&custom_title=Linguagens&bg_color=0d1117&title_color=e5383b&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Top Langs"/>
+  <picture><img height="195" src="https://github-readme-stats-one-taupe-85.vercel.app/api?username=ViniciusBorsatti&show_icons=true&include_all_commits=true&count_private=true&custom_title=Estat%C3%ADsticas&bg_color=0d1117&title_color=e5383b&icon_color=e5383b&text_color=c9d1d9&ring_color=e5383b&border_color=30363d&border_radius=10" alt="GitHub Stats"/></picture>
+  <picture><img height="195" src="https://github-readme-stats-one-taupe-85.vercel.app/api/top-langs/?username=ViniciusBorsatti&layout=compact&langs_count=8&count_private=true&custom_title=Linguagens&bg_color=0d1117&title_color=e5383b&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Top Langs"/></picture>
 </p>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e5383b,50:9e1a20,100:4a0f12&height=100&section=footer" alt=""/>
+<picture><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:e5383b,50:9e1a20,100:4a0f12&height=100&section=footer" alt=""/></picture>
