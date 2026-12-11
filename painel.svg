@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+    <defs>
+      <radialGradient id="face" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#1c2128"/><stop offset="1" stop-color="#0b0e13"/></radialGradient>
+      <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+      <linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0607"/><stop offset="1" stop-color="#0d0304"/></linearGradient>
+      <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
+    </defs>
+    <rect x="1" y="1" width="878" height="248" rx="18" fill="url(#panel)" stroke="#30363d"/>
+    <circle cx="323" cy="30" r="5.5" fill="#21262d"/><circle cx="323" cy="30" r="5.5" fill="#f0f6fc" opacity="0" filter="url(#glow2)"><animate attributeName="opacity" values="0;1;1;0;1" keyTimes="0;.15;.45;.6;1" dur="1.6s" begin="0.15s" fill="freeze"/></circle><circle cx="349" cy="30" r="5.5" fill="#21262d"/><circle cx="349" cy="30" r="5.5" fill="#f0f6fc" opacity="0" filter="url(#glow2)"><animate attributeName="opacity" values="0;1;1;0;1" keyTimes="0;.15;.45;.6;1" dur="1.6s" begin="0.22s" fill="freeze"/></circle><circle cx="375" cy="30" r="5.5" fill="#21262d"/><circle cx="375" cy="30" r="5.5" fill="#f0f6fc" opacity="0" filter="url(#glow2)"><animate attributeName="opacity" values="0;1;1;0;1" keyTimes="0;.15;.45;.6;1" dur="1.6s" begin="0.29s" fill="freeze"/></circle><circle cx="401" cy="30" r="5.5" fill="#21262d"/><circle cx="401" cy="30" r="5.5" fill="#f0f6fc" opacity="0" filter="url(#glow2)"><animate attributeName="opacity" values="0;1;1;0;1" keyTimes="0;.15;.45;.6;1" dur="1.6s" begin="0.36s" fill="freeze"/></circle><circle cx="427" cy="30" r="5.5" fill="#21262d"/><circle cx="427" cy="30" r="5.5" fill="#ff8a8d" opacity="0" filter="url(#glow2)"><animate attributeName="opacity" values="0;1;1;0;1" keyTimes="0;.15;.45;.6;1" dur="1.6s" begin="0.43s" fill="freeze"/></circle><circle cx="453" cy="30" r="5.5" fill="#21262d"/><circle cx="453" cy="30" r="5.5" fill="#ff8a8d" opacity="0" filter="url(#glow2)"><animate attributeName="opacity" values="0;1;1;0;1" keyTimes="0;.15;.45;.6;1" dur="1.6s" begin="0.50s" fill="freeze"/></circle><circle cx="479" cy="30" r="5.5" fill="#21262d"/><circle cx="479" cy="30" r="5.5" fill="#ff8a8d" opacity="0" filter="url(#glow2)"><animate attributeName="opacity" values="0;1;1;0;1" keyTimes="0;.15;.45;.6;1" dur="1.6s" begin="0.57s" fill="freeze"/></circle><circle cx="505" cy="30" r="5.5" fill="#21262d"/><circle cx="505" cy="30" r="5.5" fill="#ff2a2e" opacity="0" filter="url(#glow2)"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.15;.45;.6;1" dur="1.6s" begin="0.64s" fill="freeze"/></circle><circle cx="531" cy="30" r="5.5" fill="#21262d"/><circle cx="531" cy="30" r="5.5" fill="#ff2a2e" opacity="0" filter="url(#glow2)"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.15;.45;.6;1" dur="1.6s" begin="0.71s" fill="freeze"/></circle><circle cx="557" cy="30" r="5.5" fill="#21262d"/><circle cx="557" cy="30" r="5.5" fill="#ff2a2e" opacity="0" filter="url(#glow2)"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.15;.45;.6;1" dur="1.6s" begin="0.78s" fill="freeze"/></circle>
+    <circle cx="185" cy="132" r="106" fill="url(#face)" stroke="#30363d" stroke-width="1.5"/>
+<circle cx="185" cy="132" r="101" fill="none" stroke="#21262d" stroke-width="1"/>
+<path d="M266.30 98.32 A88 88 0 0 1 247.23 194.23" stroke="#e5383b" stroke-width="7" fill="none" opacity=".9"/>
+<path d="M131.26 185.74 A76 76 0 1 1 238.83 185.65" stroke="#e5383b" stroke-width="3" fill="none" stroke-linecap="round" filter="url(#glow)" stroke-dasharray="358.1 358.1" stroke-dashoffset="358.1" opacity=".85"><animate attributeName="stroke-dashoffset" values="358.1;83.3;97.6" keyTimes="0;.7;1" dur="2.2s" begin="0s" fill="freeze" calcMode="spline" keySplines=".25 .1 .25 1;.4 0 .6 1"/></path>
+<line x1="128.4" y1="188.6" x2="119.9" y2="197.1" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="138.3" y="182.7" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">0</text>
+<line x1="110.0" y1="172.1" x2="103.9" y2="175.4" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="106.5" y1="147.6" x2="94.8" y2="149.9" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="120.3" y="148.9" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">50</text>
+<line x1="100.4" y1="123.7" x2="93.4" y2="123.0" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="111.1" y1="101.4" x2="100.0" y2="96.8" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="124.0" y="110.7" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">100</text>
+<line x1="119.3" y1="78.1" x2="113.9" y2="73.6" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="140.6" y1="65.5" x2="133.9" y2="55.5" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="148.3" y="81.1" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">150</text>
+<line x1="160.3" y1="50.7" x2="158.3" y2="44.0" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="185.0" y1="52.0" x2="185.0" y2="40.0" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="185.0" y="70.0" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">200</text>
+<line x1="209.7" y1="50.7" x2="211.7" y2="44.0" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="229.4" y1="65.5" x2="236.1" y2="55.5" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="221.7" y="81.1" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">250</text>
+<line x1="250.7" y1="78.1" x2="256.1" y2="73.6" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="258.9" y1="101.4" x2="270.0" y2="96.8" stroke="#ff6b6e" stroke-width="2.2" opacity="1"/>
+<text x="246.0" y="110.7" text-anchor="middle" font-size="12" font-weight="600" fill="#ff6b6e">300</text>
+<line x1="269.6" y1="123.7" x2="276.6" y2="123.0" stroke="#ff6b6e" stroke-width="1" opacity="0.6"/>
+<line x1="263.5" y1="147.6" x2="275.2" y2="149.9" stroke="#ff6b6e" stroke-width="2.2" opacity="1"/>
+<text x="249.7" y="148.9" text-anchor="middle" font-size="12" font-weight="600" fill="#ff6b6e">350</text>
+<line x1="260.0" y1="172.1" x2="266.1" y2="175.4" stroke="#ff6b6e" stroke-width="1" opacity="0.6"/>
+<line x1="241.6" y1="188.6" x2="250.1" y2="197.1" stroke="#ff6b6e" stroke-width="2.2" opacity="1"/>
+<text x="231.7" y="182.7" text-anchor="middle" font-size="12" font-weight="600" fill="#ff6b6e">400</text>
+<text x="185" y="162" text-anchor="middle" font-size="10" letter-spacing="1.5" fill="#8b949e">CONTRIB. / SEMANA</text>
+<text x="185" y="194" text-anchor="middle" font-size="28" font-weight="700" fill="#f0f6fc" font-family="Consolas,Menlo,monospace">291</text>
+<g transform="translate(185 132)"><g>
+      <animateTransform attributeName="transform" type="rotate" values="135;405;337.425;329.425;331.425" keyTimes="0;.32;.68;.86;1" dur="2.2s" begin="0s" fill="freeze" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .3 1;.4 0 .6 1;.4 0 .6 1"/>
+      <set attributeName="transform" to="rotate(135)" begin="0s"/>
+      <g><animateTransform attributeName="transform" type="rotate" additive="sum" values="0;1.2;-.6;.9;0" dur=".5s" begin="2.2s" repeatCount="indefinite"/>
+      <path d="M-14 -2.2 L82 -.8 L82 .8 L-14 2.2 Z" fill="#ff3b3e" filter="url(#glow2)"/>
+      <path d="M-14 -2.2 L82 -.8 L82 .8 L-14 2.2 Z" fill="#ff5a5d"/>
+      </g></g>
+      <circle r="11" fill="#161b22" stroke="#30363d" stroke-width="2"/><circle r="4" fill="#e5383b"/></g>
+    <circle cx="695" cy="132" r="106" fill="url(#face)" stroke="#30363d" stroke-width="1.5"/>
+<circle cx="695" cy="132" r="101" fill="none" stroke="#21262d" stroke-width="1"/>
+<path d="M776.30 98.32 A88 88 0 0 1 757.23 194.23" stroke="#e5383b" stroke-width="7" fill="none" opacity=".9"/>
+<path d="M641.26 185.74 A76 76 0 1 1 748.83 185.65" stroke="#e5383b" stroke-width="3" fill="none" stroke-linecap="round" filter="url(#glow)" stroke-dasharray="358.1 358.1" stroke-dashoffset="358.1" opacity=".85"><animate attributeName="stroke-dashoffset" values="358.1;126.2;140.6" keyTimes="0;.7;1" dur="2.2s" begin="0.25s" fill="freeze" calcMode="spline" keySplines=".25 .1 .25 1;.4 0 .6 1"/></path>
+<line x1="638.4" y1="188.6" x2="629.9" y2="197.1" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="648.3" y="182.7" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">0</text>
+<line x1="620.0" y1="172.1" x2="613.9" y2="175.4" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="616.5" y1="147.6" x2="604.8" y2="149.9" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="630.3" y="148.9" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">250</text>
+<line x1="610.4" y1="123.7" x2="603.4" y2="123.0" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="621.1" y1="101.4" x2="610.0" y2="96.8" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="634.0" y="110.7" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">500</text>
+<line x1="629.3" y1="78.1" x2="623.9" y2="73.6" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="650.6" y1="65.5" x2="643.9" y2="55.5" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="658.3" y="81.1" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">750</text>
+<line x1="670.3" y1="50.7" x2="668.3" y2="44.0" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="695.0" y1="52.0" x2="695.0" y2="40.0" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="695.0" y="70.0" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">1000</text>
+<line x1="719.7" y1="50.7" x2="721.7" y2="44.0" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="739.4" y1="65.5" x2="746.1" y2="55.5" stroke="#c9d1d9" stroke-width="2.2" opacity="1"/>
+<text x="731.7" y="81.1" text-anchor="middle" font-size="12" font-weight="600" fill="#e6edf3">1250</text>
+<line x1="760.7" y1="78.1" x2="766.1" y2="73.6" stroke="#c9d1d9" stroke-width="1" opacity="0.6"/>
+<line x1="768.9" y1="101.4" x2="780.0" y2="96.8" stroke="#ff6b6e" stroke-width="2.2" opacity="1"/>
+<text x="756.0" y="110.7" text-anchor="middle" font-size="12" font-weight="600" fill="#ff6b6e">1500</text>
+<line x1="779.6" y1="123.7" x2="786.6" y2="123.0" stroke="#ff6b6e" stroke-width="1" opacity="0.6"/>
+<line x1="773.5" y1="147.6" x2="785.2" y2="149.9" stroke="#ff6b6e" stroke-width="2.2" opacity="1"/>
+<text x="759.7" y="148.9" text-anchor="middle" font-size="12" font-weight="600" fill="#ff6b6e">1750</text>
+<line x1="770.0" y1="172.1" x2="776.1" y2="175.4" stroke="#ff6b6e" stroke-width="1" opacity="0.6"/>
+<line x1="751.6" y1="188.6" x2="760.1" y2="197.1" stroke="#ff6b6e" stroke-width="2.2" opacity="1"/>
+<text x="741.7" y="182.7" text-anchor="middle" font-size="12" font-weight="600" fill="#ff6b6e">2000</text>
+<text x="695" y="162" text-anchor="middle" font-size="10" letter-spacing="1.5" fill="#8b949e">CONTRIB. / 30 DIAS</text>
+<text x="695" y="194" text-anchor="middle" font-size="28" font-weight="700" fill="#f0f6fc" font-family="Consolas,Menlo,monospace">1215</text>
+<g transform="translate(695 132)"><g>
+      <animateTransform attributeName="transform" type="rotate" values="135;405;305.025;297.025;299.025" keyTimes="0;.32;.68;.86;1" dur="2.2s" begin="0.25s" fill="freeze" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .3 1;.4 0 .6 1;.4 0 .6 1"/>
+      <set attributeName="transform" to="rotate(135)" begin="0s"/>
+      <g>
+      <path d="M-14 -2.2 L82 -.8 L82 .8 L-14 2.2 Z" fill="#ff3b3e" filter="url(#glow2)"/>
+      <path d="M-14 -2.2 L82 -.8 L82 .8 L-14 2.2 Z" fill="#ff5a5d"/>
+      </g></g>
+      <circle r="11" fill="#161b22" stroke="#30363d" stroke-width="2"/><circle r="4" fill="#e5383b"/></g>
+    <g>
+     <rect x="335" y="62" width="210" height="150" rx="10" fill="url(#lcd)" stroke="#4a0f12"/>
+     <text x="352" y="86" font-size="10" letter-spacing="1.5" fill="#b31b23">MARCHA</text>
+     <text x="440" y="150" text-anchor="middle" font-size="72" font-weight="800" fill="#ff4d4f" font-family="Consolas,Menlo,monospace" filter="url(#glow)" opacity="0">6<animate attributeName="opacity" values="0;1" begin="1.4s" dur=".3s" fill="freeze"/></text>
+     <text x="528" y="86" text-anchor="end" font-size="10" letter-spacing="1" fill="#b31b23">SEQ <tspan fill="#ff6b6e" font-weight="700">12 DIAS</tspan></text>
+     <line x1="350" y1="168" x2="530" y2="168" stroke="#4a0f12"/>
+     <text x="352" y="188" font-size="10" letter-spacing="1.5" fill="#b31b23">ODÔMETRO</text>
+     <text x="528" y="189" text-anchor="end" font-size="15" font-weight="700" fill="#ff6b6e" font-family="Consolas,Menlo,monospace">004 453</text>
+     <text x="352" y="204" font-size="10" letter-spacing="1.5" fill="#b31b23">PRs</text>
+     <text x="528" y="205" text-anchor="end" font-size="11" font-weight="700" fill="#ff6b6e" font-family="Consolas,Menlo,monospace">1</text>
+    </g>
+    <text x="440" y="238" text-anchor="middle" font-size="10" letter-spacing="2" fill="#484f58">VINICIUSBORSATTI · GITHUB</text>
+    </svg>
